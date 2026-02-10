@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <!-- Binary texture pattern -->
+    <pattern id="binPattern" patternUnits="userSpaceOnUse" width="120" height="120">
+      <rect width="120" height="120" fill="#ffffff"/>
+      <g fill="#000000" opacity="0.14" font-family="monospace" font-size="18">
+        <text x="8"  y="24">0100110101010010</text>
+        <text x="8"  y="48">1010010110100101</text>
+        <text x="8"  y="72">0010101100101011</text>
+        <text x="8"  y="96">1101001011010010</text>
+        <text x="8"  y="120">0110100101101001</text>
+      </g>
+    </pattern>
+
+    <!-- Mask to show texture OUTSIDE the hexagon -->
+    <mask id="outsideHexMask">
+      <!-- White = visible -->
+      <rect x="0" y="0" width="600" height="900" fill="#ffffff"/>
+      <!-- Black = hidden (the hexagon area) -->
+      <polygon id="hexMaskPoly"
+        points="300,235 420,305 420,445 300,515 180,445 180,305"
+        fill="#000000"/>
+    </mask>
+  </defs>
+
+  <!-- Outer frame (taller than wide) -->
+  <rect x="22" y="22" width="556" height="856" fill="#ffffff" stroke="#000000" stroke-width="4"/>
+
+  <!-- Binary texture outside the hexagon -->
+  <rect x="22" y="22" width="556" height="856" fill="url(#binPattern)" mask="url(#outsideHexMask)"/>
+
+  <!-- Central hexagon -->
+  <polygon
+    points="300,235 420,305 420,445 300,515 180,445 180,305"
+    fill="#ffffff" stroke="#000000" stroke-width="4"/>
+
+  <!-- Monitor inside hexagon -->
+  <g stroke="#000000" stroke-width="4" fill="#ffffff">
+    <!-- Screen bezel -->
+    <rect x="230" y="320" width="140" height="105" rx="10" ry="10"/>
+    <!-- Inner screen -->
+    <rect x="245" y="335" width="110" height="75" rx="6" ry="6" fill="#ffffff"/>
+    <!-- Stand -->
+    <path d="M295 425 L305 425 L312 455 L288 455 Z" fill="#ffffff"/>
+    <rect x="270" y="455" width="60" height="12" rx="6" ry="6"/>
+  </g>
+
+  <!-- Prompt inside monitor -->
+  <text x="300" y="382"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="28"
+        fill="#000000">$&gt;_</text>
+
+  <!-- Ex-libris label (subtle, optional but classic) -->
+  <text x="300" y="160"
+        text-anchor="middle"
+        font-family="serif"
+        font-size="28"
+        letter-spacing="2"
+        fill="#000000">EX LIBRIS</text>
+
+  <!-- Name / initials -->
+  <text x="300" y="830"
+        text-anchor="middle"
+        font-family="serif"
+        font-size="26"
+        fill="#000000">KEVIN ENCINAS</text>
+
+  <!-- Small initials monogram -->
+  <text x="300" y="858"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="18"
+        fill="#000000" opacity="0.85">K E</text>
+</svg>

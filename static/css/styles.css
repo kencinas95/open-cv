@@ -1,0 +1,382 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, system-ui, sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    background: #3f7e53;
+    color: #ddd;    
+    padding: 1rem 20%;     
+    box-shadow: 0px 3px 15px 3px rgba(0, 0, 0, 0.5);
+    text-shadow: 1px 1px 2px #000;  
+    display: block;
+}
+
+header .exlibris {
+    width: 50px;
+}
+
+header h2 {
+    font-size: 1.5rem;
+    display: inline;
+}
+
+header span {
+    font-size: 1rem;
+    display: inline;
+    margin-left: 1rem;
+}
+
+header ul {
+    list-style: none;
+    display: inline;
+    float: right;    
+    line-height: 2.5;
+}
+
+header ul li {
+    display: inline;
+    margin-left: 0.5rem;
+}
+
+header ul li a {
+    color: #ddd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header ul li a:hover {        
+    text-decoration: none;
+    text-shadow: 1px 1px 2px #000, 1px 2px 4px #fff;
+}
+
+.download-btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background: #3f7e53;
+    color: #ddd;
+    text-decoration: none;
+    border-radius: 5px;
+    box-shadow: 0px 4px 8px 0px rgba(155, 81, 81, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    width: 100%;
+    padding: 1rem;
+    text-align: center;;
+}
+
+.container {    
+    max-width: 900px;
+    margin: auto;    
+    padding: 2rem 1rem;
+    padding-top: 10rem;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+h3 {
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 0.5rem;
+}
+
+#who-am-i {
+    text-align: center;
+}
+
+#who-am-i h3 {
+    text-align: left;
+}
+
+#who-am-i .profile {
+    display: block;
+    width: 300px;
+    height: auto;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0px 4px 8px 5px rgba(0, 0, 0, 0.2), 0px 6px 8px 10px rgba(0, 0, 0, 0.2);
+}
+
+#who-am-i h4 {
+    margin-top: 1.5rem;
+}
+
+#who-am-i .info {
+    width: 50%;
+    margin: auto;    
+    margin-top: 1rem;
+    padding: 1rem;
+    text-align: left;
+}
+
+#who-am-i .info .row {
+    margin-bottom: 1rem;
+    text-align: right;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+#who-am-i .info .row label{ 
+    float: left;
+    font-weight: bold;
+}
+
+#who-am-i .info .row ul {    
+    list-style: none;
+    padding-left: 0px;
+}
+
+.flag {
+    display: inline !important;
+    width: 20px;
+    height: auto;
+    margin-left: 0.25rem;
+}
+
+.links {
+    width: 100%;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.links a {
+    display: inline !important;
+    margin-right: 2rem;
+}
+
+.links img {
+    width: 50px !important;
+    display: inline !important;
+    border-radius: 5px;
+    box-shadow: 0px 4px 8px 0px rgba(155, 81, 81, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+#about p {
+    padding: 0px 0.5rem;
+    font-style: italic;
+    margin-bottom: 0.2rem;
+}
+
+.item {
+    margin-bottom: 1.5rem;
+    padding: 25px;	
+    box-shadow: 0px 4px 8px 0px rgba(155, 81, 81, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.item .header {
+    display: block;
+    text-align: left;    
+}
+
+.item .header {
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+    gap: 1rem;
+}
+
+.item .header .logo {
+    width: 60px;
+}
+
+.item .header .info h4 {
+    font-weight: bolder;
+    font-size: 1.2rem;
+}
+
+.item .header .info span {
+    font-weight: bolder;
+    color: #979797;
+    font-size: 1rem;
+    line-height: 0.0000014;
+}
+
+.item .content {
+    padding: 0px 15px;
+}
+
+.item .content .description {
+    margin-top: 0.5rem;
+    padding: 0.3rem;
+    font-style: italic;    
+}
+
+.item .content hr {
+    margin: 1rem 0;
+    border: none;
+    border-top: 1px solid rgba(0,0,0,0.3);
+}
+
+.item .content ul {
+    margin-left: 2rem;
+}
+
+.item .content ul li {
+    margin-bottom: 0.5rem;    
+}
+
+.key-contributions {
+    margin-left: 2em;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skills li {
+    list-style: none;
+    background: #e0e0e0;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #ddd;
+    font-size: 0.9rem;
+}	
+
+
+/* 1) Evitar que imágenes se salgan */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 2) Header responsive (desktop primero) */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+
+  padding: 1rem 20%;
+}
+
+/* nav sin float */
+header ul {
+  float: none;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  line-height: normal;
+}
+
+header ul li {
+  display: block; /* con flex ya no hace falta inline */
+  margin-left: 0; /* lo maneja gap */
+}
+
+/* 3) Who I Am */
+#who-am-i .profile {
+  width: min(300px, 100%);
+}
+
+/* Mejor que width:50% fijo */
+#who-am-i .info {
+  width: 100%;
+  max-width: 520px;
+}
+
+/* Reemplazar float layout por flex (más robusto) */
+#who-am-i .info .row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+
+  text-align: left;
+}
+
+#who-am-i .info .row label {
+  float: none;
+}
+
+/* 4) Items (experience/education) */
+.item .header {
+  flex-wrap: wrap;
+}
+
+.item .header .logo {
+  width: 60px;
+}
+
+/* 5) Breakpoint mobile */
+@media (max-width: 768px) {
+  header {
+    padding: 0.75rem 1rem; /* clave: adiós 20% */
+  }
+
+  header h2 {
+    display: block;
+    width: 100%;
+  }
+
+  header span {
+    display: block;
+    margin-left: 0;
+    width: 100%;
+  }
+
+  header ul {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .container {
+    padding-top: 12rem; /* el header ocupa más alto cuando wrappea */
+  }
+
+  .item {
+    padding: 16px;
+  }
+
+  .item .content {
+    padding: 0;
+  }
+
+  .item .header .logo {
+    width: 48px;
+  }
+}
+
+/* 6) Breakpoint muy chico */
+@media (max-width: 420px) {
+  .container {
+    padding-top: 13rem;
+  }
+
+  .links a {
+    margin-right: 1rem;
+  }
+
+  .links img {
+    width: 42px !important;
+  }
+}
